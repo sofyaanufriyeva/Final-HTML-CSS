@@ -1,0 +1,86 @@
+.skills__wrapper {
+    padding: 88px 0;
+    border-bottom: rgb(224, 211, 197) 1px solid;
+}
+
+@media screen and (max-width: 1024px) {
+    .skills__wrapper {
+        padding: 72px 0;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .skills__wrapper {
+        padding: 66px 0;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .skills__wrapper {
+        padding: 48px 0;
+    }
+}
+
+.skills__heading {
+    color: #1B1F2A;
+    font-size: 36px;
+    margin-bottom: 32px;
+}
+
+@media screen and (max-width: 1024px) {
+    .skills__heading {
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .skills__heading {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .skills__heading {
+        font-size: 26px;
+    }
+}
+
+.skills__inner {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+@media screen and (max-width: 600px) {
+    .skills__inner {
+        grid-template-columns: 1fr;
+    }
+}
+
+.skills__card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+}
+
+.skills__title {
+    color: #1B1F2A;
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.skills__text {
+    color: #4A5163;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.skills__list {
+    margin-left: 18px;
+}
+
+.skills__list-item {
+    font-size: 16px;
+    line-height: 26px;
+    color: #1B1F2A;
+}

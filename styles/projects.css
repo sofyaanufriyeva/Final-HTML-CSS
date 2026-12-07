@@ -1,0 +1,108 @@
+.projects__wrapper {
+    padding: 88px 0;
+    border-bottom: rgb(224, 211, 197) 1px solid;
+}
+
+@media screen and (max-width: 1024px) {
+    .projects__wrapper {
+        padding: 72px 0;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .projects__wrapper {
+        padding: 66px 0;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .projects__wrapper {
+        padding: 48px 0;
+    }
+}
+
+.projects__heading {
+    color: #1B1F2A;
+    font-size: 36px;
+    margin-bottom: 32px;
+}
+
+@media screen and (max-width: 1024px) {
+    .projects__heading {
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .projects__heading {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .projects__heading {
+        font-size: 26px;
+    }
+}
+
+.projects__inner {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+@media screen and (max-width: 900px) {
+    .projects__inner {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .projects__inner {
+        grid-template-columns: 1fr;
+    }
+}
+
+.projects__card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 16px;
+    height: 100%;
+}
+
+.projects__img {
+    height: 180px;
+}
+
+.projects__card-inner {
+    background-color: #ffffff;
+    padding: 24px;
+    flex-grow: 1;
+}
+
+.projects__add-info {
+    font-size: 12px;
+    background-color: #FBEBC8;
+    color: #5A3F00;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.projects__title {
+    font-size: 20px;
+    margin: 12px 0;
+    color: #1B1F2A;
+}
+
+.projects__text {
+    color: #3A4152;
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 12px;
+}
+
+.projects__technologies {
+    color: #4A5163;
+    font-size: 12px;
+}

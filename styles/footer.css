@@ -1,0 +1,31 @@
+.footer__wrapper {
+    padding: 32px 0;
+    border-top: rgb(224, 211, 197) 1px solid;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media screen and (max-width: 375px) {
+    .footer__wrapper {
+        flex-direction: column;
+        gap: 16px;
+        align-items: start;
+    }
+}
+
+.footer__text {
+    font-size: 14px;
+    color: #4A5163;
+}
+
+.footer__top-link {
+    font-size: 14px;
+    color: #2748C8;
+    text-decoration: underline;
+    transition: color .2s ease;
+}
+
+.footer__top-link:hover, .footer__top-link:focus, .footer__top-link:focus-visible {
+    color: #4c6ceb
+}

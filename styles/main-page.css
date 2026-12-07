@@ -1,0 +1,123 @@
+.main-page__wrapper {
+    padding: 88px 0;
+    border-bottom: rgb(224, 211, 197) 1px solid;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+@media screen and (max-width: 1024px) {
+    .main-page__wrapper {
+        padding: 72px 0;
+    }
+}
+
+@media screen and (max-width: 840px) {
+    .main-page__wrapper {
+        padding: 56px 0;
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .main-page__wrapper {
+        padding: 40px 0;
+    }
+}
+
+.main-page__add-info {
+    color: #2748C8;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    line-height: 25px;
+}
+
+.main-page__description {
+    color: #1B1F2A;
+    font-size: 64px;
+    line-height: 70px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+@media screen and (max-width: 1024px) {
+    .main-page__description {
+        font-size: 48px;
+        line-height: 53px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .main-page__description {
+        font-size: 44px;
+        line-height: 48px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .main-page__description {
+        font-size: 34px;
+        line-height: 37px;
+    }
+}
+
+.main-page__text {
+    color: #4A5163;
+    max-width: 480px;
+    line-height: 31px;
+    font-size: 20px;
+    margin-bottom: 32px;
+}
+
+@media screen and (max-width: 1024px) {
+    .main-page__text {
+        font-size: 18px;
+        line-height: 28px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .main-page__text {
+        font-size: 16px;
+        line-height: 26px;
+    }
+}
+
+.main-page__btn {
+    background-color: #2748C8;
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 12px 30px;
+    font-weight: 500;
+    transition: background-color .2s ease;
+}
+
+.main-page__btn:hover, .main-page__btn:focus, .main-page__btn:focus-visible {
+    background-color: #4c6ceb
+}
+
+.main-page__img {
+    max-width: 480px;
+    height: 340px;
+}
+
+@media screen and (max-width: 1024px) {
+    .main-page__img {
+        max-width: 400px;
+        height: 280px;
+    }
+}
+
+@media screen and (max-width: 840px) {
+    .main-page__img {
+        margin-left: auto;
+    }
+}
+
+@media screen and (max-width: 460px) {
+    .main-page__img {
+        display: none;
+    }
+}

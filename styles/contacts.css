@@ -1,0 +1,86 @@
+.contacts__wrapper {
+    padding: 88px 0;
+}
+
+@media screen and (max-width: 1024px) {
+    .contacts__wrapper {
+        padding: 72px 0;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .contacts__wrapper {
+        padding: 66px 0;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .contacts__wrapper {
+        padding: 48px 0;
+    }
+}
+
+.contacts__title {
+    color: #1B1F2A;
+    font-size: 36px;
+    margin-bottom: 32px;
+}
+
+@media screen and (max-width: 1024px) {
+    .contacts__title {
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .contacts__title {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .contacts__title {
+        font-size: 26px;
+    }
+}
+
+.contacts__link {
+    color: #2748C8;
+    line-height: 50px;
+    font-size: 32px;
+    text-decoration: underline;
+    font-weight: 700;
+    transition: color .2s ease;
+}
+
+@media screen and (max-width: 1024px) {
+    .contacts__link {
+        font-size: 28px;
+        line-height: 43px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .contacts__link {
+        font-size: 26px;
+        line-height: 40px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .contacts__link {
+        font-size: 20px;
+        line-height: 31px;
+    }
+}
+
+.contacts__link:hover, .contacts__link:focus, .contacts__link:focus-visible {
+    color: #4c6ceb
+}
+
+.contacts__text {
+    margin-top: 12px;
+    max-width: 600px;
+    font-size: 14px;
+    color: #4A5163;
+}
