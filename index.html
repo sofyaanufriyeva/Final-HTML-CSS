@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль разработчика</title>
+    <meta name="description" content="Портфолио frontend-разработчика Алины Андреевой. Создаю понятные и адаптивные интерфейсы. Примеры проектов, скиллы и контакты для связи.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+    <header class="header" id="start">
+        <div class="container">
+            <div class="header__wrapper">
+                <span class="header__main">Алина Андреева</span>
+                <nav class="header__nav">
+                    <ul class="header__nav-list">
+                        <li class="header__nav-item">
+                            <a href="#about-me" class="header__nav-link">Обо мне</a>
+                        </li>
+                        <li class="header__nav-item">
+                            <a href="#skills" class="header__nav-link">Навыки</a>
+                        </li>
+                        <li class="header__nav-item">
+                            <a href="#projects" class="header__nav-link">Проекты</a>
+                        </li>
+                        <li class="header__nav-item">
+                            <a href="#contacts" class="header__nav-link">Контакты</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main id="main">
+        <h1 class="visually-hidden">Главная страница разработчика</h1>
+        <section class="main-page">
+            <div class="container">
+                <div class="main-page__wrapper">
+                    <div class="main-page__info-wrapper">
+                        <span class="main-page__add-info">Frontend-разработчик&nbsp;&mdash; учебный профиль</span>
+                        <h2 class="main-page__description">Делаю понятные и&nbsp;адаптивные интерфейсы</h2>
+                        <p class="main-page__text">Учусь вёрстке и&nbsp;вывожу в&nbsp;работу&nbsp;то, что уже умею: семантический HTML, аккуратный CSS и&nbsp;страницы, которые читаются на&nbsp;любом экране.</p>
+                        <a href="#projects" class="main-page__btn">Смотреть проекты</a>
+                    </div>
+                    <img class="main-page__img" src="./images/main-page-img.png" alt="" aria-hidden="true">
+                </div>
+            </div>
+        </section>
+        <section class="about-me" id="about-me">
+            <div class="container">
+                <div class="about-me__wrapper">
+                    <h2 class="about-me__title">Обо мне</h2>
+                    <div class="about-me__wrapper-info">
+                        <img class="about-me__img" src="./images/laptop.png" alt="" aria-hidden="true">
+                        <div class="about-me__inner">
+                            <p class="about-me__text">Я&nbsp;начинаю путь во&nbsp;фронтенд-разработке. Собираю учебные страницы на&nbsp;HTML и&nbsp;CSS, учусь делать вёрстку, которая не&nbsp;ломается при смене ширины экрана, и&nbsp;проверяю её&nbsp;на&nbsp;доступность: подписи к&nbsp;изображениям, контраст, видимый фокус.</p>
+                            <p class="about-me__text">Сейчас осваиваю JavaScript и&nbsp;Git. Эти темы я&nbsp;не&nbsp;выдаю за&nbsp;подтверждённый опыт: ниже они вынесены в&nbsp;отдельный список &laquo;Изучаю&raquo;.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="skills" id="skills">
+            <div class="container">
+                <div class="skills__wrapper">
+                    <h2 class="skills__heading">Навыки</h2>
+                    <div class="skills__inner">
+                        <div class="skills__card">
+                            <h3 class="skills__title">Применяю в&nbsp;учебных проектах</h3>
+                            <p class="skills__text">Есть практика на&nbsp;собственных работах</p>
+                            <ul class="skills__list">
+                                <li class="skills__list-item">Семантический HTML5</li>
+                                <li class="skills__list-item">CSS: Flexbox и&nbsp;Grid</li>
+                                <li class="skills__list-item">Адаптивная вёерстка (desktop first)</li>
+                                <li class="skills__list-item">Базовая доступность: alt, контраст, фокус</li>
+                            </ul>
+                        </div>
+                        <div class="skills__card">
+                            <h3 class="skills__title">Изучаю</h3>
+                            <p class="skills__text">В&nbsp;процессе, подтверждённого опыта пока нет</p>
+                            <ul class="skills__list">
+                                <li class="skills__list-item">JavaScript: DOM и&nbsp;события</li>
+                                <li class="skills__list-item">Git и&nbsp;GitHub</li>
+                                <li class="skills__list-item">Figma: макеты и&nbsp;интерфейсы</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="projects" id="projects">
+            <div class="container">
+                <div class="projects__wrapper">
+                    <h2 class="projects__heading">Проекты</h2>
+                    <div class="projects__inner">
+                        <article class="projects__card">
+                            <img class="projects__img" src="./images/cafe.jpg" alt="Фото кафе">
+                            <div class="projects__card-inner">
+                                <span class="projects__add-info">Учебная концепция</span>
+                                <h3 class="projects__title">Кофейня "Зерно"</h3>
+                                <p class="projects__text">Одностраничный лендинг: показать меню и&nbsp;часы работы так, чтобы их&nbsp;находили с&nbsp;первого экрана.</p>
+                                <span class="projects__technologies"><b>Технологии:</b> HTML, CSS Grid</span>
+                            </div>
+                        </article>
+                        <article class="projects__card">
+                            <img class="projects__img" src="./images/planner.jpg" alt="Фото блокнота">
+                            <div class="projects__card-inner">
+                                <span class="projects__add-info">Учебная концепция</span>
+                                <h3 class="projects__title">Планировщик недели</h3>
+                                <p class="projects__text">Интерфейс списка дел по&nbsp;дням недели. Логика пока не&nbsp;реализована: учусь JavaScript.</p>
+                                <span class="projects__technologies"><b>Технологии:</b> HTML, CSS, JS (изучаю)</span>
+                            </div>
+                        </article>
+                        <article class="projects__card">
+                            <img class="projects__img" src="./images/trip.jpg" alt="Фото гор">
+                            <div class="projects__card-inner">
+                                <span class="projects__add-info">Учебная концепция</span>
+                                <h3 class="projects__title">Блог о&nbsp;путешествиях</h3>
+                                <p class="projects__text">Шаблон статьи с&nbsp;читаемой типографикой и&nbsp;адаптивной сеткой фотографий.</p>
+                                <span class="projects__technologies"><b>Технологии:</b> HTML, Flexbox, Grid</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contacts" id="contacts">
+            <div class="container">
+                <div class="contacts__wrapper">
+                    <h2 class="contacts__title">Контакты</h2>
+                    <a class="contacts__link" href="mailto:demo@example.com" target="_blank">example@gmail.com</a>
+                    <p class="contacts__text">Адрес демонстрационный. Формы на&nbsp;странице нет: ссылка открывает вашу почтовую программу.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper">
+                <span class="footer__text">&copy;&nbsp;Алина Андреева, учебный профиль</span>
+                <a href="#start" class="footer__top-link">Наверх</a>
+            </div>
+        </div>  
+    </footer>
+</body>
+</html>
