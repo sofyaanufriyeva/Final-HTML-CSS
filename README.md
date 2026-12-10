@@ -52,15 +52,19 @@ Settings → Pages, в разделе Branch выберите `main` и папк
 
 ## Использованные материалы
 
-- Изображения в папке `images/`: [укажите источник и лицензию каждого
-  файла или напишите, что сделали сами].
-- Шрифты: [укажите, какие подключены, или «системные шрифты»].
-- Все тексты написаны автором.
+### Шрифт
+- Onest, Google Fonts, лицензия SIL Open Font License 1.1.
+  Подключён через Google Fonts: https://fonts.google.com/specimen/Onest
 
-## Ограничения
+### Изображения
 
-- Проекты в разделе «Проекты» являются учебными концепциями: у них нет
-  рабочих демо и ссылок на код.
-- Контактной формы нет. Адрес в разделе «Контакты» демонстрационный.
-- JavaScript не используется, поэтому на мобильной ширине меню не раскрывается.
-- Проверено вручную в браузере, автоматических тестов нет.
+| Файл | Источник | Автор | Лицензия |
+|---|---|---|---|
+| images/cafe.jpg | https://images.unsplash.com/photo-1542372147193-a7aca54189cd?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D | Rizky Subagja | [Unsplash License](https://unsplash.com/license) |
+| images/planner.jpg | https://images.unsplash.com/photo-1768055105012-4c53791b2877?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D | Jakub Żerdzicki | [Unsplash License](https://unsplash.com/license) |
+| images/trip.jpg | https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1121&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D | Dino Reichmuth | [Unsplash License](https://unsplash.com/license) |
+| images/laptop.png | Создано с помощью Claude (Anthropic), по моему запросу, 12.2026 | Я (запрос и доработка), Claude (генерация) | По условиям использования Claude |
+| images/main-page-img.png | Создано с помощью Claude (Anthropic), по моему запросу, 12.2026 | Я (запрос и доработка), Claude (генерация) | По условиям использования Claude |
+
+### Остальное
+Разметка, стили и тексты написаны мной.
